@@ -1091,7 +1091,7 @@ class Asset(BaseModel):
     """
     url: str
     name: str
-    label: str
+    label: str | None
     content_type: str
     size: int
     browser_download_url: str

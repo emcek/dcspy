@@ -1,3 +1,11 @@
+## 3.8.3
+* Fix error while chackin for new release - #628 (@emcek)
+* Fix issue opening explorel while clickinc on configuratioin in About dialog - #629 (@emcek)
+* Fix issue craching to desktop while try opening application - #630 (@emcek)
+* Internal:
+  * Update package, pydantic and pyyaml to latest versions
+  * Fix building documantation
+
 ## 3.8.2
 * Fix GKeys weren't working for the Apache - #626 (@emcek)
 * Remove support for Python 3.10 - #627 (@emcek)
@@ -6,6 +14,10 @@
   * Update all others dependencies to latest versions
   * correctness cleanup, and stricter validation, without major new feature additions - #617 (@emcek)
   * Update checking DCS-BIOS version
+  * Display text on LCD is more reliable
+  * Rework configuration migration
+  * Improve RequestModel and ControlKeyData models
+  * Load default config function is more robust and reliable
 
 ## 3.8.1
 * Fix debugger tab in dark mode - #551 (@emcek)
