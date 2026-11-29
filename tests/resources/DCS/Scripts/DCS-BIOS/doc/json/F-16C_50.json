@@ -2422,13 +2422,13 @@
                                                 "DED_L1_FORMAT": {
                                                                          "category": "DED Display (New)",
                                                                      "control_type": "display",
-                                                                      "description": "Line 1 Format (i=inverse)",
+                                                                      "description": "Line 1 Format (i=inverse, b=big)",
                                                                        "identifier": "DED_L1_FORMAT",
                                                                            "inputs": [  ],
                                                                           "outputs": [ {
                                                                                                     "address": 18022,
                                                                                          "address_identifier": "F_16C_50_DED_L1_FORMAT_A",
-                                                                                                "description": "Line 1 Format (i=inverse)",
+                                                                                                "description": "Line 1 Format (i=inverse, b=big)",
                                                                                                  "max_length": 24,
                                                                                                      "suffix": "",
                                                                                                        "type": "string"
@@ -2452,13 +2452,13 @@
                                                 "DED_L2_FORMAT": {
                                                                          "category": "DED Display (New)",
                                                                      "control_type": "display",
-                                                                      "description": "Line 2 Format (i=inverse)",
+                                                                      "description": "Line 2 Format (i=inverse, b=big)",
                                                                        "identifier": "DED_L2_FORMAT",
                                                                            "inputs": [  ],
                                                                           "outputs": [ {
                                                                                                     "address": 18046,
                                                                                          "address_identifier": "F_16C_50_DED_L2_FORMAT_A",
-                                                                                                "description": "Line 2 Format (i=inverse)",
+                                                                                                "description": "Line 2 Format (i=inverse, b=big)",
                                                                                                  "max_length": 24,
                                                                                                      "suffix": "",
                                                                                                        "type": "string"
@@ -2482,13 +2482,13 @@
                                                 "DED_L3_FORMAT": {
                                                                          "category": "DED Display (New)",
                                                                      "control_type": "display",
-                                                                      "description": "Line 3 Format (i=inverse)",
+                                                                      "description": "Line 3 Format (i=inverse, b=big)",
                                                                        "identifier": "DED_L3_FORMAT",
                                                                            "inputs": [  ],
                                                                           "outputs": [ {
                                                                                                     "address": 18070,
                                                                                          "address_identifier": "F_16C_50_DED_L3_FORMAT_A",
-                                                                                                "description": "Line 3 Format (i=inverse)",
+                                                                                                "description": "Line 3 Format (i=inverse, b=big)",
                                                                                                  "max_length": 24,
                                                                                                      "suffix": "",
                                                                                                        "type": "string"
@@ -2512,13 +2512,13 @@
                                                 "DED_L4_FORMAT": {
                                                                          "category": "DED Display (New)",
                                                                      "control_type": "display",
-                                                                      "description": "Line 4 Format (i=inverse)",
+                                                                      "description": "Line 4 Format (i=inverse, b=big)",
                                                                        "identifier": "DED_L4_FORMAT",
                                                                            "inputs": [  ],
                                                                           "outputs": [ {
                                                                                                     "address": 18094,
                                                                                          "address_identifier": "F_16C_50_DED_L4_FORMAT_A",
-                                                                                                "description": "Line 4 Format (i=inverse)",
+                                                                                                "description": "Line 4 Format (i=inverse, b=big)",
                                                                                                  "max_length": 24,
                                                                                                      "suffix": "",
                                                                                                        "type": "string"
@@ -2542,13 +2542,13 @@
                                                 "DED_L5_FORMAT": {
                                                                          "category": "DED Display (New)",
                                                                      "control_type": "display",
-                                                                      "description": "Line 5 Format (i=inverse)",
+                                                                      "description": "Line 5 Format (i=inverse, b=big)",
                                                                        "identifier": "DED_L5_FORMAT",
                                                                            "inputs": [  ],
                                                                           "outputs": [ {
                                                                                                     "address": 18118,
                                                                                          "address_identifier": "F_16C_50_DED_L5_FORMAT_A",
-                                                                                                "description": "Line 5 Format (i=inverse)",
+                                                                                                "description": "Line 5 Format (i=inverse, b=big)",
                                                                                                  "max_length": 24,
                                                                                                      "suffix": "",
                                                                                                        "type": "string"
@@ -4576,6 +4576,10 @@
                                                                                                "description": "set position",
                                                                                                  "interface": "set_state",
                                                                                                  "max_value": 1
+                                                                                           }, {
+                                                                                                  "argument": "TOGGLE",
+                                                                                               "description": "Toggle switch state",
+                                                                                                 "interface": "action"
                                                                                            } ],
                                                                                 "outputs": [ {
                                                                                                                      "address": 17436,
@@ -4590,7 +4594,7 @@
                                                                                            }, {
                                                                                                           "address": 17440,
                                                                                                "address_identifier": "F_16C_50_FUEL_QTY_SEL_T_KNB_A",
-                                                                                                      "description": "possible values: \"1\" \"0\" ",
+                                                                                                      "description": "possible values: \"1\" \"0\"",
                                                                                                        "max_length": 1,
                                                                                                            "suffix": "_STR",
                                                                                                              "type": "string"

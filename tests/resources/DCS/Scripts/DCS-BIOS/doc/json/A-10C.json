@@ -10768,7 +10768,7 @@
                                                                                       }, {
                                                                                                      "address": 4466,
                                                                                           "address_identifier": "A_10C_ILS_KHZ_A",
-                                                                                                 "description": "possible values: \"10\" \"15\" \"30\" \"35\" \"50\" \"55\" \"70\" \"75\" \"90\" \"95\" ",
+                                                                                                 "description": "possible values: \"10\" \"15\" \"30\" \"35\" \"50\" \"55\" \"70\" \"75\" \"90\" \"95\"",
                                                                                                   "max_length": 2,
                                                                                                       "suffix": "_STR",
                                                                                                         "type": "string"
@@ -10799,7 +10799,7 @@
                                                                                       }, {
                                                                                                      "address": 4462,
                                                                                           "address_identifier": "A_10C_ILS_MHZ_A",
-                                                                                                 "description": "possible values: \"108\" \"109\" \"110\" \"111\" ",
+                                                                                                 "description": "possible values: \"108\" \"109\" \"110\" \"111\"",
                                                                                                   "max_length": 3,
                                                                                                       "suffix": "_STR",
                                                                                                         "type": "string"
@@ -15563,7 +15563,7 @@
                                                                                        }, {
                                                                                                       "address": 4374,
                                                                                            "address_identifier": "A_10C_TISL_ALT_1000_A",
-                                                                                                  "description": "possible values: \"0\" \"1\" \"2\" \"3\" \"4\" \"5\" \"6\" \"7\" \"8\" \"9\" \"0\"",
+                                                                                                  "description": "possible values: \"0\" \"1\" \"2\" \"3\" \"4\" \"5\" \"6\" \"7\" \"8\" \"9\"",
                                                                                                    "max_length": 1,
                                                                                                        "suffix": "_STR",
                                                                                                          "type": "string"
@@ -15594,7 +15594,7 @@
                                                                                        }, {
                                                                                                       "address": 4372,
                                                                                            "address_identifier": "A_10C_TISL_ALT_10000_A",
-                                                                                                  "description": "possible values: \"0\" \"1\" \"2\" \"3\" \"4\" \"5\" \"6\" \"7\" \"8\" \"9\" \"0\"",
+                                                                                                  "description": "possible values: \"0\" \"1\" \"2\" \"3\" \"4\" \"5\" \"6\" \"7\" \"8\" \"9\"",
                                                                                                    "max_length": 1,
                                                                                                        "suffix": "_STR",
                                                                                                          "type": "string"
@@ -15697,7 +15697,7 @@
                                                                                        }, {
                                                                                                       "address": 4376,
                                                                                            "address_identifier": "A_10C_TISL_CODE1_A",
-                                                                                                  "description": "possible values: \"0\" \"0.5\" \"1\" \"1.5\" \"2\" \"2.5\" \"3\" \"3.5\" \"4\" \"4.5\" \"5\" \"5.5\" \"6\" \"6.5\" \"7\" \"7.5\" \"8\" \"8.5\" \"9\" \"9.5\" \"0\"",
+                                                                                                  "description": "possible values: \"0\" \"0.5\" \"1\" \"1.5\" \"2\" \"2.5\" \"3\" \"3.5\" \"4\" \"4.5\" \"5\" \"5.5\" \"6\" \"6.5\" \"7\" \"7.5\" \"8\" \"8.5\" \"9\" \"9.5\"",
                                                                                                    "max_length": 3,
                                                                                                        "suffix": "_STR",
                                                                                                          "type": "string"
@@ -15728,7 +15728,7 @@
                                                                                        }, {
                                                                                                       "address": 4380,
                                                                                            "address_identifier": "A_10C_TISL_CODE2_A",
-                                                                                                  "description": "possible values: \"0\" \"0.5\" \"1\" \"1.5\" \"2\" \"2.5\" \"3\" \"3.5\" \"4\" \"4.5\" \"5\" \"5.5\" \"6\" \"6.5\" \"7\" \"7.5\" \"8\" \"8.5\" \"9\" \"9.5\" \"0\"",
+                                                                                                  "description": "possible values: \"0\" \"0.5\" \"1\" \"1.5\" \"2\" \"2.5\" \"3\" \"3.5\" \"4\" \"4.5\" \"5\" \"5.5\" \"6\" \"6.5\" \"7\" \"7.5\" \"8\" \"8.5\" \"9\" \"9.5\"",
                                                                                                    "max_length": 3,
                                                                                                        "suffix": "_STR",
                                                                                                          "type": "string"
@@ -15759,7 +15759,7 @@
                                                                                        }, {
                                                                                                       "address": 4384,
                                                                                            "address_identifier": "A_10C_TISL_CODE3_A",
-                                                                                                  "description": "possible values: \"0\" \"0.5\" \"1\" \"1.5\" \"2\" \"2.5\" \"3\" \"3.5\" \"4\" \"4.5\" \"5\" \"5.5\" \"6\" \"6.5\" \"7\" \"7.5\" \"8\" \"8.5\" \"9\" \"9.5\" \"0\"",
+                                                                                                  "description": "possible values: \"0\" \"0.5\" \"1\" \"1.5\" \"2\" \"2.5\" \"3\" \"3.5\" \"4\" \"4.5\" \"5\" \"5.5\" \"6\" \"6.5\" \"7\" \"7.5\" \"8\" \"8.5\" \"9\" \"9.5\"",
                                                                                                    "max_length": 3,
                                                                                                        "suffix": "_STR",
                                                                                                          "type": "string"
@@ -15790,7 +15790,7 @@
                                                                                        }, {
                                                                                                       "address": 4388,
                                                                                            "address_identifier": "A_10C_TISL_CODE4_A",
-                                                                                                  "description": "possible values: \"0\" \"0.5\" \"1\" \"1.5\" \"2\" \"2.5\" \"3\" \"3.5\" \"4\" \"4.5\" \"5\" \"5.5\" \"6\" \"6.5\" \"7\" \"7.5\" \"8\" \"8.5\" \"9\" \"9.5\" \"0\"",
+                                                                                                  "description": "possible values: \"0\" \"0.5\" \"1\" \"1.5\" \"2\" \"2.5\" \"3\" \"3.5\" \"4\" \"4.5\" \"5\" \"5.5\" \"6\" \"6.5\" \"7\" \"7.5\" \"8\" \"8.5\" \"9\" \"9.5\"",
                                                                                                    "max_length": 3,
                                                                                                        "suffix": "_STR",
                                                                                                          "type": "string"
