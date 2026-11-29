@@ -22,10 +22,11 @@ from webbrowser import open_new_tab
 from packaging import version
 from pydantic import ValidationError
 from PySide6 import __version__ as pyside6_ver
-from PySide6.QtCore import QAbstractItemModel, QFile, QIODevice, QMetaObject, QObject, QRunnable, Qt, QThreadPool, Signal, SignalInstance, Slot
+from PySide6.QtCore import (QAbstractItemModel, QDir, QFile, QIODevice, QMetaObject, QObject, QProcess, QRunnable, Qt, QThreadPool, QUrl, Signal,
+                            SignalInstance, Slot)
 from PySide6.QtCore import __version__ as qt6_ver
-from PySide6.QtGui import (QAction, QActionGroup, QColor, QColorConstants, QFont, QGuiApplication, QIcon, QPixmap, QShowEvent, QStandardItemModel, QStyleHints,
-                           QTextCharFormat)
+from PySide6.QtGui import (QAction, QActionGroup, QColor, QColorConstants, QDesktopServices, QFont, QGuiApplication, QIcon, QPixmap, QShowEvent,
+                           QStandardItemModel, QStyleHints, QTextCharFormat)
 from PySide6.QtUiTools import QUiLoader
 from PySide6.QtWidgets import (QApplication, QButtonGroup, QCheckBox, QComboBox, QCompleter, QDialog, QDockWidget, QFileDialog, QGroupBox, QLabel, QLineEdit,
                                QListView, QMainWindow, QMenu, QMessageBox, QProgressBar, QPushButton, QRadioButton, QSlider, QSpinBox, QStatusBar,
@@ -460,8 +461,8 @@ class DcsPyQtGui(QMainWindow):
     def _generate_table(self) -> None:
         """Generate a table of combo boxes with completer functionality."""
         ctrl_list_without_sep = [item for item in self.ctrl_list if item and CTRL_LIST_SEPARATOR not in item]
-        for row in range(0, self.device.rows.total):
-            for col in range(0, self.device.cols):
+        for row in range(self.device.rows.total):
+            for col in range(self.device.cols):
                 self._make_combo_with_completer_at(row, col, ctrl_list_without_sep)
         if self.current_row != -1 and self.current_col != -1:
             cell_combo: QComboBox | QWidget = self.tw_gkeys.cellWidget(self.current_row, self.current_col)
@@ -789,7 +790,7 @@ class DcsPyQtGui(QMainWindow):
         :param widget: QComboBox instance
         """
         model: QStandardItemModel | QAbstractItemModel = widget.model()
-        for i in range(0, widget.count()):
+        for i in range(widget.count()):
             if text in model.item(i).text():
                 model.item(i).setFlags(Qt.ItemFlag.NoItemFlags)
 
@@ -1857,7 +1858,7 @@ class AboutDialog(QDialog):
         text += f'<br><b>System</b>: {d.system}{d.release} ver. {d.ver} ({architecture()[0]})'
         text += f'<br><b>Processor</b>: {d.proc}'
         text += f'<br><b>Python</b>: {python_implementation()}-{python_version()}'
-        text += f'<br><b>Config</b>: <a href="file:///{default_yaml.parent}">{default_yaml.name}</a>'
+        text += f'<br><b>Config</b>: Directory with: <a href="{QUrl.fromLocalFile(str(default_yaml.parent)).toString()}">{default_yaml.name}</a>'
         text += f'<br><b>Git</b>: {d.git_ver}'
         text += f'<br><b>PySide6</b>: {pyside6_ver} / <b>Qt</b>: {qt6_ver}'
         text += f'<br><b>DCSpy</b>: {d.dcspy_ver}'
@@ -1869,6 +1870,7 @@ class AboutDialog(QDialog):
         text += f'<br><b>DCS World</b>: <a href="https://www.digitalcombatsimulator.com/en/news/changelog/stable/{d.dcs_ver}/">{d.dcs_ver}</a>'
         text += '</p></body></html>'
         self.tb_info.setText(text)
+        self.tb_info.anchorClicked.connect(self._open_info_link)
 
     def _prepare_licenses(self) -> None:
         """Prepare licenses text."""
@@ -1894,6 +1896,18 @@ class AboutDialog(QDialog):
             text += f'<br>License: {data["license"]}</p>'
         text += '</body></html>'
         self.tb_licenses.setText(text)
+
+    @staticmethod
+    def _open_info_link(url: QUrl) -> None:
+        """
+        Open a link in the default web browser or file explorer.
+
+        :param url: QUrl object representing the link to open
+        """
+        if url.isLocalFile():
+            QProcess.startDetached('explorer.exe', [QDir.toNativeSeparators(url.toLocalFile())])
+        elif url.scheme() in ('http', 'https'):
+            QDesktopServices.openUrl(url)
 
 
 class WorkerSignals(QObject):

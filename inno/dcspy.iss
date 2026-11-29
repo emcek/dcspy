@@ -2,7 +2,7 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 
 #define MyAppName "dcspy"
-#define MyAppVersion "3.8.2"
+#define MyAppVersion "3.8.3"
 #define MyAppPublisher "Michał Plichta"
 #define MyAppURL "https://dcspy.readthedocs.io/en/latest/"
 #define MyAppExeName "dcspy.exe"
@@ -33,7 +33,7 @@ LicenseFile=D:\a\dcspy\dcspy\LICENSE.md
 ; Uncomment the following line to run in non administrative install mode (install for current user only).
 ;PrivilegesRequired=lowest
 OutputDir=D:\a\dcspy\dcspy\inno
-OutputBaseFilename=dcspy_3.8.2_setup
+OutputBaseFilename=dcspy_3.8.3_setup
 SetupIconFile=D:\a\dcspy\dcspy\inno\SetupClassicIcon.ico
 SolidCompression=yes
 WizardStyle=modern
@@ -75,7 +75,6 @@ Source: "D:\a\dcspy\dcspy\dcs_py.dist\certifi\*"; DestDir: "{app}\certifi"; Flag
 Source: "D:\a\dcspy\dcspy\dcs_py.dist\dcspy\*"; DestDir: "{app}\dcspy"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "D:\a\dcspy\dcspy\dcs_py.dist\librt\*"; DestDir: "{app}\librt"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "D:\a\dcspy\dcspy\dcs_py.dist\lupa\*"; DestDir: "{app}\lupa"; Flags: ignoreversion recursesubdirs createallsubdirs
-Source: "D:\a\dcspy\dcspy\dcs_py.dist\mypy\*"; DestDir: "{app}\mypy"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "D:\a\dcspy\dcspy\dcs_py.dist\PIL\*"; DestDir: "{app}\PIL"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "D:\a\dcspy\dcspy\dcs_py.dist\pydantic_core\*"; DestDir: "{app}\pydantic_core"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "D:\a\dcspy\dcspy\dcs_py.dist\PySide6\*"; DestDir: "{app}\PySide6"; Flags: ignoreversion recursesubdirs createallsubdirs

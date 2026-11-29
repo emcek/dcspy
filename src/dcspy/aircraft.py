@@ -345,8 +345,7 @@ class F16C50(AdvancedAircraft):
         :return: The modified string with replaced symbols.
         """
         value = replace_symbols(value, self.COLOR_SYMBOLS_TO_REPLACE)
-        value = substitute_symbols(value, self.COLOR_SYMBOLS_TO_SUBSTITUTE)
-        return value
+        return substitute_symbols(value, self.COLOR_SYMBOLS_TO_SUBSTITUTE)
 
 
 class F4E45MC(AdvancedAircraft):
@@ -693,7 +692,7 @@ class AH64DBLKII(AdvancedAircraft):
         kwargs: ApacheAllDrawModesKwargs = ApacheAllDrawModesKwargs(draw=ImageDraw.Draw(img), scale=1)
         if self.mode == ApacheEufdMode.PRE:
             kwargs['x_cords'] = [0] * 5 + [80] * 5
-            kwargs['y_cords'] = [j * 8 for j in range(0, 5)] * 2
+            kwargs['y_cords'] = [j * 8 for j in range(5)] * 2
             kwargs['font'] = self.lcd.font_xs
             del kwargs['scale']
         getattr(self, f'_draw_for_{self.mode}')(**kwargs)
@@ -704,7 +703,7 @@ class AH64DBLKII(AdvancedAircraft):
         kwargs: ApacheAllDrawModesKwargs = ApacheAllDrawModesKwargs(draw=ImageDraw.Draw(img), scale=2)
         if self.mode == ApacheEufdMode.PRE:
             kwargs['x_cords'] = [0] * 10
-            kwargs['y_cords'] = [j * 24 for j in range(0, 10)]
+            kwargs['y_cords'] = [j * 24 for j in range(10)]
             kwargs['font'] = self.lcd.font_l
             del kwargs['scale']
         getattr(self, f'_draw_for_{self.mode}')(**kwargs)
@@ -1047,7 +1046,7 @@ def draw_autopilot_channels(lcd: LcdInfo,
                             c_rect: tuple[float, float, float, float],
                             c_text: tuple[float, float],
                             draw_obj: ImageDraw.ImageDraw,
-                            turn_on: str | int | float) -> None:
+                            turn_on: str | float) -> None:
     """
     Draw rectangles with a background for autopilot channels.
 

@@ -39,7 +39,7 @@
       "id": 204246018,
       "node_id": "RA_kwDODdMFZs4MLIwC",
       "name": "dcspy-3.6.1-py3-none-any.whl",
-      "label": "",
+      "label": null,
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -74,7 +74,7 @@
       "id": 204246021,
       "node_id": "RA_kwDODdMFZs4MLIwF",
       "name": "dcspy-3.6.1.tar.gz",
-      "label": "",
+      "label": null,
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -109,7 +109,7 @@
       "id": 204246019,
       "node_id": "RA_kwDODdMFZs4MLIwD",
       "name": "dcspy.exe",
-      "label": "",
+      "label": null,
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -144,7 +144,7 @@
       "id": 204246016,
       "node_id": "RA_kwDODdMFZs4MLIwA",
       "name": "dcspy_cli.exe",
-      "label": "",
+      "label": null,
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -179,7 +179,7 @@
       "id": 204246020,
       "node_id": "RA_kwDODdMFZs4MLIwE",
       "name": "dcspy_nuitka.exe",
-      "label": "",
+      "label": null,
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -214,7 +214,7 @@
       "id": 204246017,
       "node_id": "RA_kwDODdMFZs4MLIwB",
       "name": "dcspy_nuitka_cli.exe",
-      "label": "",
+      "label": null,
       "uploader": {
         "login": "github-actions[bot]",
         "id": 41898282,
@@ -251,7 +251,7 @@
       "digest": "sha256:29251e84ec9ae73ea822922d4bf9d2d7be04820d485c78f2851b5d987e9ff1ad",
       "download_count": 6,
       "id": 288825030,
-      "label": "",
+      "label": null,
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/u/475312?v=4",
         "events_url": "https://api.github.com/users/emcek/events{/privacy}",
