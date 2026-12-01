@@ -69,3 +69,4 @@ jobs:
         with:
           sarif_file: results.sarif
           category: codacy          # ← this is the important line
+          wait-for-processing: true
