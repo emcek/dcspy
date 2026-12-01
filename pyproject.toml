@@ -68,7 +68,7 @@ dcspy = 'dcspy.run:run'
 test = [
     'interrogate==1.7.0',
     'isort==10.0.0b3',
-    'lxml==6.2.0',
+    'lxml==6.2.1',
     'mypy==2.4.1',
     'pip-audit==2.10.1',
     'pytest==9.2.0',
@@ -229,5 +229,5 @@ dev = [
     'nuitka>=4.0.0',
     'pre-commit>=4.5.0',
     'PySide6-stubs',
-    "ty>=0.0.29",
+    "ty>=1.0.0",
 ]
