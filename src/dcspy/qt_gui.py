@@ -1876,7 +1876,6 @@ class AboutDialog(QDialog):
         """Prepare licenses text."""
         packages = {
             'cffi': {'webpage': 'https://github.com/python-cffi/cffi', 'license': 'MIT'},
-            'eval-type-backport': {'webpage': 'https://github.com/alexmojaki/eval_type_backport', 'license': 'MIT'},
             'GitPython': {'webpage': 'https://github.com/gitpython-developers/GitPython', 'license': 'BSD-3-Clause'},
             'Lupa': {'webpage': 'https://github.com/scoder/lupa', 'license': 'MIT style'},
             'packaging': {'webpage': 'https://github.com/pypa/packaging', 'license': 'Apache-2.0 OR BSD-2-Clause'},
