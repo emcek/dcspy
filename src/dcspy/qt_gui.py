@@ -1484,7 +1484,7 @@ class DcsPyQtGui(QMainWindow):
         :param job: GUI method or function to run in background
         :param signal_handlers: Signals as keys: finished, error, result, progress and values as callable
         """
-        progress = True if 'progress' in signal_handlers.keys() else False
+        progress = True if 'progress' in signal_handlers else False
         worker: QRunnable | WorkerSignalsMixIn = Worker(func=job, with_progress=progress)
         worker.setup_signal_handlers(signal_handlers=signal_handlers)
         if isinstance(job, partial):

@@ -1,10 +1,14 @@
+## 3.9.0
+* Add support for all F-14 variants #623 (@emcek):
+  * **F-14A-95-GR**, **F-14A-135-GR-Early**, **F-14A-135-GR**, **F-14BU**
+
 ## 3.8.3
-* Fix error while chackin for new release - #628 (@emcek)
-* Fix issue opening explorel while clickinc on configuratioin in About dialog - #629 (@emcek)
-* Fix issue craching to desktop while try opening application - #630 (@emcek)
+* Fix issue crashing to desktop while trying to open application - #642 (@emcek)
+* Fix error while checking for new release - #643 (@emcek)
+* Fix issue opening explorer while clicking on configuration in About dialog - #644 (@emcek)
 * Internal:
-  * Update package, pydantic and pyyaml to latest versions
-  * Fix building documantation
+  * Update `packaging`, `pydantic` and `pyyaml` to latest versions
+  * Fix building documentation
 
 ## 3.8.2
 * Fix GKeys weren't working for the Apache - #626 (@emcek)

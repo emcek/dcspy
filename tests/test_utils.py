@@ -88,7 +88,7 @@ def test_dummy_save_load_migrate(tmpdir):
     assert d_cfg == {'font_mono_s': 9}
     d_cfg = migrate(cfg=d_cfg)
     assert d_cfg == {
-        'api_ver': '3.8.3',
+        'api_ver': '3.9.0',
         'device': 'G13',
         'save_lcd': False,
         'show_gui': True,
@@ -302,21 +302,23 @@ def test_run_command(cmd, result):
 
 
 @mark.parametrize('plane_str, roots , values', [
-    ('FA-18C_hornet', 80, 534),
-    ('F-16C_50', 51, 551),
-    ('F-4E-45MC', 119, 1150),
-    ('Ka-50', 77, 600),
-    ('Ka-50_3', 77, 600),
-    ('Mi-8MT', 77, 801),
-    ('Mi-24P', 114, 1002),
-    ('AH-64D_BLK_II', 54, 743),
-    ('A-10C', 64, 778),
-    ('A-10C_2', 64, 778),
-    ('F-14A-135-GR', 78, 1142),
-    ('F-14A-135-GR-Early', 78, 1142),
-    ('F-14B', 78, 1142),
-    ('AV8BNA', 48, 519),
-    ('F-15ESE', 99, 913),
+    ('FA-18C_hornet', 81, 535),
+    ('F-16C_50', 52, 552),
+    ('F-4E-45MC', 121, 1173),
+    ('Ka-50', 78, 601),
+    ('Ka-50_3', 78, 601),
+    ('Mi-8MT', 78, 802),
+    ('Mi-24P', 115, 1003),
+    ('AH-64D_BLK_II', 55, 744),
+    ('A-10C', 65, 779),
+    ('A-10C_2', 65, 779),
+    ('F-14A-95-GR', 89, 1312),
+    ('F-14A-135-GR', 89, 1312),
+    ('F-14A-135-GR-Early', 89, 1312),
+    ('F-14B', 89, 1312),
+    ('F-14BU', 89, 1312),
+    ('AV8BNA', 49, 520),
+    ('F-15ESE', 100, 914),
 ])
 def test_get_full_bios_for_plane(plane_str, roots, values, test_dcs_bios):
     model = utils.get_full_bios_for_plane(plane=plane_str, bios_dir=test_dcs_bios)
@@ -356,19 +358,20 @@ def test_get_plane_aliases_all(test_dcs_bios):
         'AH-64D_BLK_II': ['CommonData', 'AH-64D'],
         'AV8BNA': ['CommonData', 'AV8BNA', 'NS430'],
         'F-14A-135-GR': ['CommonData', 'F-14', 'NS430'],
+        'F-14A-95-GR': ['CommonData', 'F-14', 'NS430'],
         'F-14A-135-GR-Early': ['CommonData', 'F-14', 'NS430'],
         'F-14B': ['CommonData', 'F-14', 'NS430'],
         'F-14BU': ['CommonData', 'F-14', 'NS430'],
         'F-15ESE': ['CommonData', 'F-15E', 'NS430'],
         'F-16C_50': ['CommonData', 'F-16C_50'],
-        'F-4E-45MC': ['CommonData', 'F-4E'],
+        'F-4E-45MC': ['CommonData', 'F-4E', 'NS430'],
         'FA-18C_hornet': ['CommonData', 'FA-18C_hornet'],
         'Ka-50': ['CommonData', 'Ka-50'],
         'Ka-50_3': ['CommonData', 'Ka-50'],
         'Mi-24P': ['CommonData', 'Mi-24P', 'NS430'],
         'Mi-8MT': ['CommonData', 'Mi-8MT', 'NS430'],
         'Mi-8MTV2': ['CommonData', 'Mi-8MT'],
-        'NS430': ['CommonData'],
+        'NS430': ['CommonData', 'NS430'],
     }
 
 
@@ -389,6 +392,7 @@ def test_get_planes_list(test_dcs_bios):
         'A-10C_2',
         'AH-64D_BLK_II',
         'AV8BNA',
+        'F-14A-95-GR',
         'F-14A-135-GR',
         'F-14A-135-GR-Early',
         'F-14B',
@@ -402,6 +406,7 @@ def test_get_planes_list(test_dcs_bios):
         'Mi-24P',
         'Mi-8MT',
         'Mi-8MTV2',
+        'NS430',
     ]
 
 

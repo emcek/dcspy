@@ -387,6 +387,23 @@
                                                               } ]
                                           }
                 },
+      "System": {
+                    "SYSTEM_TIME": {
+                                           "category": "System",
+                                       "control_type": "display",
+                                        "description": "System Time",
+                                         "identifier": "SYSTEM_TIME",
+                                             "inputs": [  ],
+                                            "outputs": [ {
+                                                                      "address": 1150,
+                                                           "address_identifier": "CommonData_SYSTEM_TIME_A",
+                                                                  "description": "System Time",
+                                                                   "max_length": 8,
+                                                                       "suffix": "",
+                                                                         "type": "string"
+                                                       } ]
+                                   }
+                },
         "Time": {
                           "MISS_TIME": {
                                                "category": "Time",
