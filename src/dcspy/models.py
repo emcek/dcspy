@@ -48,25 +48,24 @@ CTRL_LIST_SEPARATOR: Final = '--'
 CONFIG_YAML: Final = 'config.yaml'
 DEFAULT_YAML_FILE: Final = Path(__file__).parent / 'resources' / CONFIG_YAML
 SUPPORTED_CRAFTS = {
-    "FA18Chornet": {"name": "F/A-18C Hornet", "bios": "FA-18C_hornet"},
-    "Ka50": {"name": "Ka-50 Black Shark II", "bios": "Ka-50"},
-    "Ka503": {"name": "Ka-50 Black Shark III", "bios": "Ka-50_3"},
-    "Mi8MT": {"name": "Mi-8MTV2 Magnificent Eight", "bios": "Mi-8MT"},
-    "Mi24P": {"name": "Mi-24P Hind", "bios": "Mi-24P"},
-    "F16C50": {"name": "F-16C Viper", "bios": "F-16C_50"},
-    "F15ESE": {"name": "F-15ESE Eagle", "bios": "F-15ESE"},
-    "AH64DBLKII": {"name": "AH-64D Apache", "bios": "AH-64D_BLK_II"},
-    "A10C": {"name": "A-10C Warthog", "bios": "A-10C"},
-    "A10C2": {"name": "A-10C II Tank Killer", "bios": "A-10C_2"},
-    "F14A135GR": {"name": "F-14A Tomcat", "bios": "F-14A-135-GR"},
-    "F14A135GREarly": {"name": "F-14A Tomcat Early", "bios": "F-14A-135-GR-Early"},
-    "F14A135GR": {"name": "F-14A Tomcat Late", "bios": "F-14A-135-GR"},
-    "F14A95GR": {"name": "F-14A Tomcat Export", "bios": "F-14A-95-GR"},
-    "F14BU": {"name": "F-14B(U) Tomcat", "bios": "F-14BU"},
-    "F14B": {"name": "F-14B Tomcat", "bios": "F-14B"},
-    "AV8BNA": {"name": "AV-8B N/A Harrier", "bios": "AV8BNA"},
-    "F4E45MC": {"name": "F-4E Phantom II", "bios": "F-4E-45MC"},
-    "C130J30": {"name": "C-130J 30 Hercules", "bios": "C-130J-30"},
+    'FA18Chornet': {'name': 'F/A-18C Hornet', 'bios': 'FA-18C_hornet'},
+    'Ka50': {'name': 'Ka-50 Black Shark II', 'bios': 'Ka-50'},
+    'Ka503': {'name': 'Ka-50 Black Shark III', 'bios': 'Ka-50_3'},
+    'Mi8MT': {'name': 'Mi-8MTV2 Magnificent Eight', 'bios': 'Mi-8MT'},
+    'Mi24P': {'name': 'Mi-24P Hind', 'bios': 'Mi-24P'},
+    'F16C50': {'name': 'F-16C Viper', 'bios': 'F-16C_50'},
+    'F15ESE': {'name': 'F-15ESE Eagle', 'bios': 'F-15ESE'},
+    'AH64DBLKII': {'name': 'AH-64D Apache', 'bios': 'AH-64D_BLK_II'},
+    'A10C': {'name': 'A-10C Warthog', 'bios': 'A-10C'},
+    'A10C2': {'name': 'A-10C II Tank Killer', 'bios': 'A-10C_2'},
+    'F14A135GREarly': {'name': 'F-14A Tomcat Early', 'bios': 'F-14A-135-GR-Early'},
+    'F14A135GR': {'name': 'F-14A Tomcat Late', 'bios': 'F-14A-135-GR'},
+    'F14A95GR': {'name': 'F-14A Tomcat Export', 'bios': 'F-14A-95-GR'},
+    'F14BU': {'name': 'F-14B(U) Tomcat', 'bios': 'F-14BU'},
+    'F14B': {'name': 'F-14B Tomcat', 'bios': 'F-14B'},
+    'AV8BNA': {'name': 'AV-8B N/A Harrier', 'bios': 'AV8BNA'},
+    'F4E45MC': {'name': 'F-4E Phantom II', 'bios': 'F-4E-45MC'},
+    'C130J30': {'name': 'C-130J 30 Hercules', 'bios': 'C-130J-30'},
 }
 
 BiosValue = Union[str, int, float]
@@ -1218,8 +1217,7 @@ class Release(BaseModel):
 
         url = self.download_url(extension='', file_name='DIGESTS')
         download_file(url=url, save_path=temp_digest)
-        result = verify_hashes(file_path=local_file, digest_file=temp_digest)
-        return result
+        return verify_hashes(file_path=local_file, digest_file=temp_digest)
 
     def __str__(self) -> str:
         return f'{self.tag_name} pre:{self.prerelease} date:{self.published}'
@@ -1618,8 +1616,7 @@ class DllSdk(BaseModel):
         :return: The header content as a string.
         """
         with open(file=Path(__file__) / '..' / 'resources' / f'{self.header_file}') as header_file:
-            header = header_file.read()
-        return header
+            return header_file.read()
 
     def get_path(self) -> str:
         """
@@ -1632,8 +1629,7 @@ class DllSdk(BaseModel):
             prog_files = environ['PROGRAMW6432']
         except KeyError:
             prog_files = environ['PROGRAMFILES']
-        dll_path = f'{prog_files}\\Logitech Gaming Software\\SDK\\{self.directory}\\{arch}\\Logitech{self.name.capitalize()}.dll'
-        return dll_path
+        return f'{prog_files}\\Logitech Gaming Software\\SDK\\{self.directory}\\{arch}\\Logitech{self.name.capitalize()}.dll'
 
 
 LcdDll = DllSdk(name='LCD', directory='LCD', header_file='LogitechLCDLib.h')
