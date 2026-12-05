@@ -1,5 +1,5 @@
 ## 3.9.0
-* Add support for all F-14 variants #623 (@emcek): 
+* Add support for all F-14 variants #623 (@emcek):
   * **F-14A-95-GR**, **F-14A-135-GR-Early**, **F-14A-135-GR**, **F-14BU**
 
 ## 3.8.3
