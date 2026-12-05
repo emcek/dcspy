@@ -43,7 +43,7 @@ Why a such way? Basically advanced support is for aircraft that I own and theref
 * Mi-8MTV2 Hip - autopilot channels and Radio information
 * Mi-24P Hind - Autopilot channels and modes and Radio information
 * A-10C Warthog / A-10C II Tank Killer - Radio frequency information
-* F-14A / F-14B Tomcat - basic support for RIO CAP
+* F-14 all variants - basic support for RIO CAP
 * AV-8B Night Attack Harrier - Up Front Controller and Option Display Unit
 * AH-64D Apache - Enhanced Up Front Display (EUFD)
 * F-15E Eagle - Upfront Control Panel
