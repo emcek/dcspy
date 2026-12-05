@@ -88,7 +88,7 @@ def test_dummy_save_load_migrate(tmpdir):
     assert d_cfg == {'font_mono_s': 9}
     d_cfg = migrate(cfg=d_cfg)
     assert d_cfg == {
-        'api_ver': '3.8.3',
+        'api_ver': '3.9.0',
         'device': 'G13',
         'save_lcd': False,
         'show_gui': True,
@@ -312,9 +312,11 @@ def test_run_command(cmd, result):
     ('AH-64D_BLK_II', 55, 744),
     ('A-10C', 65, 779),
     ('A-10C_2', 65, 779),
+    ('F-14A-95-GR', 89, 1312),
     ('F-14A-135-GR', 89, 1312),
     ('F-14A-135-GR-Early', 89, 1312),
     ('F-14B', 89, 1312),
+    ('F-14BU', 89, 1312),
     ('AV8BNA', 49, 520),
     ('F-15ESE', 100, 914),
 ])
@@ -356,6 +358,7 @@ def test_get_plane_aliases_all(test_dcs_bios):
         'AH-64D_BLK_II': ['CommonData', 'AH-64D'],
         'AV8BNA': ['CommonData', 'AV8BNA', 'NS430'],
         'F-14A-135-GR': ['CommonData', 'F-14', 'NS430'],
+        'F-14A-95-GR': ['CommonData', 'F-14', 'NS430'],
         'F-14A-135-GR-Early': ['CommonData', 'F-14', 'NS430'],
         'F-14B': ['CommonData', 'F-14', 'NS430'],
         'F-14BU': ['CommonData', 'F-14', 'NS430'],
@@ -389,6 +392,7 @@ def test_get_planes_list(test_dcs_bios):
         'A-10C_2',
         'AH-64D_BLK_II',
         'AV8BNA',
+        'F-14A-95-GR',
         'F-14A-135-GR',
         'F-14A-135-GR-Early',
         'F-14B',

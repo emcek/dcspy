@@ -1,3 +1,7 @@
+## 3.9.0
+* Add support for all F-14 variants #623 (@emcek):
+  * **F-14A-95-GR**, **F-14A-135-GR-Early**, **F-14A-135-GR**, **F-14BU**
+
 ## 3.8.3
 * Fix issue crashing to desktop while trying to open application - #642 (@emcek)
 * Fix error while checking for new release - #643 (@emcek)

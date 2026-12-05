@@ -1,4 +1,4 @@
-[![image](https://img.shields.io/badge/pypi-v3.8.3-blue.svg)](https://pypi.org/project/dcspy/)
+[![image](https://img.shields.io/badge/pypi-v3.9.0-blue.svg)](https://pypi.org/project/dcspy/)
 [![Python CI](https://github.com/emcek/dcspy/actions/workflows/python-ci.yml/badge.svg?branch=master)](https://github.com/emcek/dcspy/actions/workflows/python-ci.yml)
 [![Coverage Status](https://coveralls.io/repos/github/emcek/dcspy/badge.svg?branch=master)](https://coveralls.io/github/emcek/dcspy?branch=master)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/5270a4fc2ba24261a3bfa7361150e8ff)](https://app.codacy.com/gh/emcek/dcspy/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
@@ -43,7 +43,7 @@ Why a such way? Basically advanced support is for aircraft that I own and theref
 * Mi-8MTV2 Hip - autopilot channels and Radio information
 * Mi-24P Hind - Autopilot channels and modes and Radio information
 * A-10C Warthog / A-10C II Tank Killer - Radio frequency information
-* F-14A / F-14B Tomcat - basic support for RIO CAP
+* F-14 all variants - basic support for RIO CAP
 * AV-8B Night Attack Harrier - Up Front Controller and Option Display Unit
 * AH-64D Apache - Enhanced Up Front Display (EUFD)
 * F-15E Eagle - Upfront Control Panel
