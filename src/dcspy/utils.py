@@ -662,8 +662,7 @@ def get_list_of_ctrls(inputs: dict[str, dict[str, ControlKeyData]]) -> list[str]
     result_list = []
     for section, controllers in inputs.items():
         result_list.append(f'{CTRL_LIST_SEPARATOR} {section} {CTRL_LIST_SEPARATOR}')
-        for ctrl_name in controllers:
-            result_list.append(ctrl_name)
+        result_list.extend(controllers)
     return result_list
 
 
