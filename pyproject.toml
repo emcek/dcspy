@@ -193,8 +193,8 @@ include = ['src', 'tests']
 exclude = ['src/dcspy/qt_gui.py', 'src/dcspy/qtgui_rc.py']
 
 [tool.ty.rules]
-unresolved-import = 'ignore'
-unresolved-attribute = 'ignore'
+import-not-found = 'ignore'
+missing-attribute = 'ignore'
 invalid-argument-type = 'ignore'
 possibly-missing-submodule = 'ignore'
 missing-argument = 'ignore'
