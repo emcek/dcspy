@@ -25,7 +25,7 @@ class UiLoader(QUiLoader):
     def __init__(self) -> None:
         """UI file loader that supports loading into an existing base instance."""
         super().__init__()
-        self._base_instance = None
+        self._base_instance: QWidget | None = None
 
     def createWidget(self, className: str, parent: QWidget | None = None, name: str = '') -> QWidget:
         """
@@ -43,7 +43,7 @@ class UiLoader(QUiLoader):
             setattr(self._base_instance, name, widget)
         return widget
 
-    def load_ui(self, ui_path: str | bytes | Path, base_instance=None) -> QWidget:
+    def load_ui(self, ui_path: str | bytes | Path, base_instance: QWidget | None = None) -> QWidget:
         """
         Load a UI file into the specified base instance.
 
@@ -61,7 +61,7 @@ class UiLoader(QUiLoader):
             return widget
         finally:
             ui_file.close()
-            self._base_instance = None   # optional but tidy
+            self._base_instance = None
 
 
 class WorkerSignals(QObject):
