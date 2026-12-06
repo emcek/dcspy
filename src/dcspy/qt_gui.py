@@ -104,8 +104,8 @@ class DcsPyQtGui(QMainWindow):
 
         if self.cb_autoupdate_bios.isChecked():
             self._bios_check_clicked(silence=True)
-        if self.cb_check_ver.isChecked():  # todo: clarify checking bios and dcspy in same way...
-            data = self.fetch_system_data(silence=False)  # todo: maybe add silence
+        if self.cb_check_ver.isChecked():
+            data = self.fetch_system_data(silence=False)
             status_ver = ''
             status_ver += f'Dcspy: {data.dcspy_ver} ' if self.config['check_ver'] else ''
             status_ver += f'BIOS: {data.bios_ver}' if self.config['check_bios'] else ''
