@@ -33,6 +33,6 @@ def load_dll(lib_type: DllSdk) -> Lib | CDLL | None:
         return dll
     except (KeyError, OSError, CDefError) as err:
         header = '*' * 44
-        LOG.error(f'\n{header}\n*{type(err).__name__:^42}*\n{header}\nLoading of {lib_type.name} SDK failed !', exc_info=True)
+        LOG.exception(f'\n{header}\n*{type(err).__name__:^42}*\n{header}\nLoading of {lib_type.name} SDK failed !')
         LOG.error(f'{header}')
         return None

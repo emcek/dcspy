@@ -39,7 +39,7 @@ repos:
                                    types-simplejson ]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.4
+    rev: v0.17.6
     hooks:
       - id: ruff
         exclude: '/qtgui_rc.py$|tests/'
@@ -71,7 +71,7 @@ repos:
       - id: validate-pyproject
 
   - repo: https://github.com/pycqa/isort
-    rev: 10.0.0b2
+    rev: 10.0.0b3
     hooks:
       - id: isort
         exclude: '/qtgui_rc.py$'

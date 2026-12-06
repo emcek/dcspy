@@ -83,7 +83,7 @@ Note: Push **Menu** and **Cancel** toggle cockpit button down, push it again tog
 * Button3 - IFF M-4 CODE Switch - cycle through HOLD/ A/B /ZERO
 * Button4 - IFF MODE 4 REPLY Switch - cycle through OUT/A/B
 
-## F-14A and B Tomcat
+## F-14 all variants
 * Button1 - RIO CAP Clear
 * Button2 - RIO CAP SW
 * Button3 - RIO CAP NE
