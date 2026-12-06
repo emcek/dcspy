@@ -22,12 +22,10 @@ from webbrowser import open_new_tab
 from packaging import version
 from pydantic import ValidationError
 from PySide6 import __version__ as pyside6_ver
-from PySide6.QtCore import (QAbstractItemModel, QDir, QFile, QIODevice, QMetaObject, QObject, QProcess, QRunnable, Qt, QThreadPool, QUrl, Signal,
-                            SignalInstance, Slot)
+from PySide6.QtCore import QAbstractItemModel, QDir, QObject, QProcess, QRunnable, Qt, QThreadPool, QUrl, Signal, SignalInstance, Slot
 from PySide6.QtCore import __version__ as qt6_ver
 from PySide6.QtGui import (QAction, QActionGroup, QColor, QColorConstants, QDesktopServices, QFont, QGuiApplication, QIcon, QPixmap, QShowEvent,
                            QStandardItemModel, QStyleHints, QTextCharFormat)
-from PySide6.QtUiTools import QUiLoader
 from PySide6.QtWidgets import (QApplication, QButtonGroup, QCheckBox, QComboBox, QCompleter, QDialog, QDockWidget, QFileDialog, QGroupBox, QLabel, QLineEdit,
                                QListView, QMainWindow, QMenu, QMessageBox, QProgressBar, QPushButton, QRadioButton, QSlider, QSpinBox, QStatusBar,
                                QSystemTrayIcon, QTableWidget, QTabWidget, QTextBrowser, QTextEdit, QToolBar, QToolBox, QWidget)
@@ -36,6 +34,7 @@ from dcspy import default_yaml, qtgui_rc
 from dcspy.models import (ALL_DEV, BIOS_REPO_NAME, CTRL_LIST_SEPARATOR, DCSPY_REPO_NAME, LOG_GUI_FMT, AnyButton, ControlDepiction, ControlKeyData,
                           DcspyConfigYaml, FontsConfig, Gkey, GuiPlaneInputRequest, GuiTab, LcdButton, LcdMono, LcdType, LogitechDeviceModel, MouseButton,
                           MsgBoxTypes, Release, RequestType, SystemData, __version__)
+from dcspy.qt_tools import UiLoader
 from dcspy.starter import DCSpyStarter
 from dcspy.utils import (CloneProgress, check_bios_ver, check_dcs_bios_entry, check_dcs_ver, check_github_repo, check_ver_at_github, collect_debug_data,
                          count_files, defaults_cfg, detect_system_color_mode, download_file, generate_bios_jsons_with_lupa, get_all_git_refs,
@@ -2015,46 +2014,6 @@ class GitCloneWorker(QRunnable, WorkerSignalsMixIn):
             self.signals.result.emit((sha, self.silence))
         finally:
             self.signals.finished.emit()
-
-
-class UiLoader(QUiLoader):
-    """UI file loader."""
-    _base_instance = None
-
-    def createWidget(self, className: str, parent: QWidget | None = None, name='') -> QWidget:
-        """
-        Create a widget.
-
-        :param className: Class name
-        :param parent: Parent
-        :param name: Name
-        :return: QWidget
-        """
-        if parent is None and self._base_instance is not None:
-            widget = self._base_instance
-        else:
-            widget = super().createWidget(className, parent, name)
-            if self._base_instance is not None:
-                setattr(self._base_instance, name, widget)
-        return widget
-
-    def load_ui(self, ui_path: str | bytes | Path, base_instance=None) -> QWidget:
-        """
-        Load a UI file.
-
-        :param ui_path: Path to a UI file
-        :param base_instance:
-        :return: QWidget
-        """
-        self._base_instance = base_instance
-        ui_file = QFile(ui_path)
-        ui_file.open(QIODevice.OpenModeFlag.ReadOnly)
-        try:
-            widget = self.load(ui_file)
-            QMetaObject.connectSlotsByName(widget)
-            return widget
-        finally:
-            ui_file.close()
 
 
 class QTextEditLogHandler(Handler):
