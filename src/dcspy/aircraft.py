@@ -689,7 +689,7 @@ class AH64DBLKII(AdvancedAircraft):
     def draw_for_lcd_mono(self, img: Image.Image) -> None:
         """Prepare image for AH-64D Apache for Mono LCD."""
         LOG.debug(f'Mode: {self.mode.name}')
-        kwargs: ApacheAllDrawModesKwargs = ApacheAllDrawModesKwargs(draw=ImageDraw.Draw(img), scale=1)
+        kwargs = ApacheAllDrawModesKwargs(draw=ImageDraw.Draw(img), scale=1)
         if self.mode == ApacheEufdMode.PRE:
             kwargs['x_cords'] = [0] * 5 + [80] * 5
             kwargs['y_cords'] = [j * 8 for j in range(5)] * 2
@@ -700,7 +700,7 @@ class AH64DBLKII(AdvancedAircraft):
     def draw_for_lcd_color(self, img: Image.Image) -> None:
         """Prepare image for AH-64D Apache for Color LCD."""
         LOG.debug(f'Mode: {self.mode.name}')
-        kwargs: ApacheAllDrawModesKwargs = ApacheAllDrawModesKwargs(draw=ImageDraw.Draw(img), scale=2)
+        kwargs = ApacheAllDrawModesKwargs(draw=ImageDraw.Draw(img), scale=2)
         if self.mode == ApacheEufdMode.PRE:
             kwargs['x_cords'] = [0] * 10
             kwargs['y_cords'] = [j * 24 for j in range(10)]
