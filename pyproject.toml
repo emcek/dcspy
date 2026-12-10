@@ -72,7 +72,7 @@ test = [
     'mypy==2.4.1',
     'pip-audit==2.10.1',
     'pytest==9.2.0',
-    'pytest-codspeed==5.0.4',
+    'pytest-codspeed==5.1.0',
     'pytest-cov==7.1.0',
     'pytest-qt==4.5.0 ; sys_platform == "win32"',
     'pytest-randomly==5.1.0',
