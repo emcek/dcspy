@@ -39,12 +39,12 @@ dynamic = ['version', 'readme']
 dependencies = [
     'cffi==2.1.1',
     'gitpython==3.2.1',
-    'lupa==2.8',
+    'lupa==2.9',
     'packaging==26.4',
     'pillow==13.0.0',
     'pydantic==2.14.4',
     'pyside6==6.11.2',
-    'pyyaml==6.0.4',
+    'pyyaml==6.0.5',
     'requests==2.34.2',
     'typing-extensions==4.16.0; python_version < "3.11"',
 ]
@@ -69,33 +69,33 @@ test = [
     'interrogate==1.7.0',
     'isort==10.0.0b3',
     'lxml==6.2.1',
-    'mypy==2.4.1',
+    'mypy==2.5.0',
     'pip-audit==2.10.1',
     'pytest==9.2.0',
-    'pytest-codspeed==5.0.4',
+    'pytest-codspeed==5.1.0',
     'pytest-cov==7.1.0',
     'pytest-qt==4.5.0 ; sys_platform == "win32"',
     'pytest-randomly==5.1.0',
-    'pytest-xdist==3.8.0',
-    'ruff==0.17.6',
-    'types-cffi==2.1.0.20261122',
+    'pytest-xdist==3.9.0',
+    'ruff==0.17.8',
+    'types-cffi==2.1.0.20261220',
     'types-defusedxml==0.7.0.20260504',
-    'types-lupa==2.8.0.20260827',
-    'types-markdown==3.11.4.20261128',
+    'types-lupa==2.9.0.20261220',
+    'types-markdown==3.11.4.20261217',
     'types-pillow==10.2.0.20240822',
-    'types-pygments==2.21.0.20261122',
+    'types-pygments==2.21.0.20261216',
     'types-pysocks==1.7.1.20261204',
-    'types-pytz==2026.6.0.20261202',
-    'types-pyyaml==6.0.12.20261122',
+    'types-pytz==2026.6.0.20261217',
+    'types-pyyaml==6.0.12.20261220',
     'types-requests==2.33.0.20261030',
-    'types-simplejson==4.3.0.20261112',
+    'types-simplejson==4.3.0.20261217',
 ]
 docs = [
-    'black==26.10.1',
+    'black==26.12.0',
     'mkdocs==1.6.1',
     'mkdocs-gen-files==0.6.1',
     'mkdocs-literate-nav==0.6.3',
-    'mkdocs-material==9.8.2',
+    'mkdocs-material==9.8.3',
     'mkdocs-plantuml==0.1.1',
     'mkdocs-section-index==0.3.12',
     'mkdocstrings==1.0.8',
@@ -193,8 +193,8 @@ include = ['src', 'tests']
 exclude = ['src/dcspy/qt_gui.py', 'src/dcspy/qtgui_rc.py']
 
 [tool.ty.rules]
-unresolved-import = 'ignore'
-unresolved-attribute = 'ignore'
+import-not-found = 'ignore'
+missing-attribute = 'ignore'
 invalid-argument-type = 'ignore'
 possibly-missing-submodule = 'ignore'
 missing-argument = 'ignore'
