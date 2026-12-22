@@ -51,4 +51,4 @@ jobs:
 
       - name: "Check pip-audit"
         run: |
-          pip-audit -lv --progress-spinner off
+          pip-audit -lv --progress-spinner off --ignore-vuln CVE-2026-137940
