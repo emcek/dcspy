@@ -226,8 +226,8 @@ PySide6-stubs = { git = 'https://github.com/python-qt-tools/PySide6-stubs.git' }
 dev = [
     'dcspy[docs,test]',
     'detect-test-pollution',
-    'nuitka>=4.0.0',
-    'pre-commit>=4.5.0',
+    'nuitka>=4.5',
+    'pre-commit>=4.6.0',
     'PySide6-stubs',
-    "ty>=1.0.0",
+    "ty>=1.5.0",
 ]
