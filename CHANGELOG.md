@@ -1,4 +1,5 @@
 ## 3.9.0
+* Improve first run experience for new user - #564 (@emcek)
 * Add support for all F-14 variants #623 (@emcek):
   * **F-14A-95-GR**, **F-14A-135-GR-Early**, **F-14A-135-GR**, **F-14BU**
 
@@ -367,7 +368,7 @@
 * **F-16C Viper** DED cleanup extra characters
 
 ## 1.6.1
-* Update **F-16C Viper** for latest DCS-BIOS (0.7.45)
+* Update **F-16C Viper** for latest DSC-BIOS (0.7.45)
 * Fresh installation of DCS-BIOS is painless
 * Drop support for Python 3.6
 
